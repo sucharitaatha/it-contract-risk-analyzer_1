@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pypdf
+openai
+python-multipart
+httpx
+pydantic
+pytest
+pytest-asyncio
+mypy
+black
+flake8

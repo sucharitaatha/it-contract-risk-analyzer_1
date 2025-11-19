@@ -1,0 +1,41 @@
+{
+  "templates": [
+    {
+      "name": "Standard IT Service Agreement",
+      "description": "A standard agreement for IT service providers outlining the terms of service.",
+      "clauses": [
+        "Scope of Services",
+        "Service Level Agreements (SLAs)",
+        "Payment Terms",
+        "Confidentiality",
+        "Termination Conditions",
+        "Liability Limitations",
+        "Indemnification"
+      ]
+    },
+    {
+      "name": "Software Development Contract",
+      "description": "A contract for software development projects detailing deliverables and timelines.",
+      "clauses": [
+        "Project Scope",
+        "Milestones and Deliverables",
+        "Payment Schedule",
+        "Intellectual Property Rights",
+        "Warranties",
+        "Dispute Resolution"
+      ]
+    },
+    {
+      "name": "Consulting Agreement",
+      "description": "An agreement for consulting services provided by IT professionals.",
+      "clauses": [
+        "Consulting Services Description",
+        "Fees and Payment Terms",
+        "Confidentiality Obligations",
+        "Non-Solicitation",
+        "Termination Rights",
+        "Governing Law"
+      ]
+    }
+  ]
+}

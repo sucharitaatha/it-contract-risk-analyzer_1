@@ -1,0 +1,31 @@
+{
+  "name": "it-contract-risk-analyzer",
+  "version": "1.0.0",
+  "description": "A web application for analyzing IT service-based contracts for risk assessment.",
+  "main": "src/main.tsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "vite": "^2.6.4",
+    "axios": "^0.21.1",
+    "react-router-dom": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.3",
+    "vite-plugin-react": "^1.0.0"
+  },
+  "keywords": [
+    "contract",
+    "risk",
+    "analysis",
+    "IT",
+    "service"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
